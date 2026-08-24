@@ -62,35 +62,12 @@ SenseAI/
 
 ---
 
-## 🚀 Kurulum
-
-```bash
-# Depoyu klonlayın
-git clone https://github.com/yilmazkck/SenseAi.git
-cd SenseAi
-
-# Backend bağımlılıklarını yükleyin
-cd backend
-pip install -r requirements.txt
-
-# Ortam değişkenlerini ayarlayın (.env dosyası)
-cp .env.example .env
-# OPENAI_API_KEY, MYSQL_URI, REDIS_URL değerlerini girin
-
-# Sunucuyu başlatın
-uvicorn main:app --reload
-```
-
----
-
 ## 👥 Takım
 
 | Rol | Sorumluluk Alanı |
 |---|---|
 | Yazılım Geliştirici / YZ Mühendisi | Backend mimarisi, LLM entegrasyonu, sürüm kontrolü |
 | UI/UX Tasarımcı | Kullanıcı akışları, arayüz tasarımı, erişilebilirlik |
-
-*(Değerlendirme esasları gereği takım üyelerinin isim bilgisi bu dosyada paylaşılmamıştır.)*
 
 ---
 
